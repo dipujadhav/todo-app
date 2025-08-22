@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<widget id="com.example.todo" version="1.0.0" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0">
+    <name>TodoApp</name>
+    <description>Advanced Todo App with Dark Mode, Categories, and Reminders</description>
+    <author email="user@example.com" href="https://example.com">
+        Todo App Team
+    </author>
+    <content src="index.html" />
+    <preference name="Orientation" value="portrait" />
+    <preference name="StatusBarOverlaysWebView" value="false" />
+    <preference name="StatusBarBackgroundColor" value="#4CAF50" />
+    <preference name="SplashScreenDelay" value="3000" />
+    <preference name="AutoHideSplashScreen" value="true" />
+    <allow-intent href="http://*/*" />
+    <allow-intent href="https://*/*" />
+    
+    <platform name="android">
+        <icon src="www/icons/icon-192x192.png" density="mdpi" />
+        <icon src="www/icons/icon-512x512.png" density="xhdpi" />
+    </platform>
+</widget>
